@@ -1,4 +1,4 @@
-# iny-Todo
+# Tiny-Todo
 
 A modern, feature-rich todo list application built with Express.js and vanilla JavaScript. This application provides a clean interface for managing your daily tasks with persistent storage and an intuitive drag-and-drop reordering system.
 
